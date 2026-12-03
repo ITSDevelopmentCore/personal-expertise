@@ -70,6 +70,8 @@ h2{font-size:clamp(30px,3.3vw,42px);line-height:1.4;margin-top:20px}
 .resume-company { font-size: 16px; font-weight: 600; }
 .resume-role { min-width: 0; }
 .resume-role h3 { margin-top: 9px; font-size: 24px; letter-spacing: -.025em; line-height: 1.5; }
+.resume-team { display: inline-flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.resume-team strong { color: var(--ink); font-weight: 600; }
 .role-abbreviation { display: inline-block; margin-left: 6px; color: var(--muted); font: 14px/1.5 var(--mono); vertical-align: middle; }
 .resume-duties { list-style: disc; padding-left: 20px; margin-top: 24px; color: var(--muted); font-size: 16px; line-height: 1.85; }
 .resume-duties li + li { margin-top: 9px; }
