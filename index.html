@@ -20,6 +20,7 @@
     <link rel="preload" href="./assets/fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./styles.css">
     <script src="./script.js" defer></script>
+    <script src="./assets/stack-search.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -28,6 +29,7 @@
         <a class="wordmark" href="#top" aria-label="alphazero — в начало страницы">alphazero<span class="wordmark-mark" aria-hidden="true">*</span></a>
         <nav aria-label="Основная навигация">
           <a href="#expertise">Экспертиза</a>
+          <a href="#stack">Стек</a>
           <a href="#experience">Резюме</a>
           <a href="#projects">Проекты</a>
           <a class="nav-contact" href="#contact">Связаться</a>
@@ -86,6 +88,405 @@
               <div><p>Опыт управления командами от 3 до 12 человек. Собираю специалистов вокруг общей цели, определяю приоритеты, объём первого релиза и процесс разработки, довожу продукт до запуска.</p><span class="mono-label">CTO · engineering leadership · delivery</span></div>
             </article>
           </div>
+        </div>
+      </section>
+
+      <section id="stack" class="stack section-space" aria-labelledby="stack-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="slash" aria-hidden="true">//</span> Технологии и инструменты</p>
+              <h2 id="stack-title">С чем работал.</h2>
+            </div>
+            <p class="section-intro">От мобильных клиентов и веб-интерфейсов до облачной инфраструктуры, VPN и AI-агентов.</p>
+          </div>
+          <form class="stack-tools" role="search" aria-label="Поиск по технологиям" data-stack-tools hidden>
+            <label for="stack-search">Найти в стеке</label>
+            <div class="stack-search-row">
+              <input id="stack-search" type="search" name="technology" placeholder="Kotlin, OpenStack, LangGraph…" autocomplete="off" maxlength="100">
+              <button class="stack-clear" type="button" data-stack-clear hidden>Сбросить</button>
+            </div>
+            <p class="stack-count" role="status" aria-live="polite" data-stack-count></p>
+          </form>
+          <div class="stack-groups">
+            <article class="stack-group" aria-labelledby="stack-category-1">
+              <h3 id="stack-category-1">Языки и платформы</h3>
+              <ul class="stack-tags" aria-label="Языки и платформы">
+                <li>Kotlin</li>
+                <li>Java</li>
+                <li>Swift</li>
+                <li>Dart</li>
+                <li>Python</li>
+                <li>Go</li>
+                <li>TypeScript</li>
+                <li>JavaScript</li>
+                <li>C#</li>
+                <li>C / C++</li>
+                <li>PHP</li>
+                <li>SQL</li>
+                <li>Bash</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Android</li>
+                <li>iOS</li>
+                <li>macOS</li>
+                <li>Windows</li>
+                <li>Linux</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-2">
+              <h3 id="stack-category-2">Android и multiplatform</h3>
+              <ul class="stack-tags" aria-label="Android и multiplatform">
+                <li>Jetpack Compose</li>
+                <li>Kotlin/JVM</li>
+                <li>Compose Multiplatform</li>
+                <li>Material 3</li>
+                <li>Kotlin Coroutines</li>
+                <li>Flow</li>
+                <li>Kotlinx Serialization</li>
+                <li>Hilt</li>
+                <li>Koin</li>
+                <li>Room</li>
+                <li>WorkManager</li>
+                <li>Navigation 3</li>
+                <li>Coil</li>
+                <li>Jetpack Glance</li>
+                <li>Google Credentials API</li>
+                <li>Google Play Billing</li>
+                <li>Google Play In-App Updates</li>
+                <li>Android Keystore</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-3">
+              <h3 id="stack-category-3">Apple</h3>
+              <ul class="stack-tags" aria-label="Apple">
+                <li>SwiftUI</li>
+                <li>UIKit</li>
+                <li>AppKit</li>
+                <li>NetworkExtension</li>
+                <li>StoreKit</li>
+                <li>CryptoKit</li>
+                <li>Keychain</li>
+                <li>APNs</li>
+                <li>AppAuth</li>
+                <li>Google Sign-In</li>
+                <li>AVFoundation</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-4">
+              <h3 id="stack-category-4">Flutter</h3>
+              <ul class="stack-tags" aria-label="Flutter">
+                <li>Flutter</li>
+                <li>Dio</li>
+                <li>go_router</li>
+                <li>flutter_secure_storage</li>
+                <li>SharedPreferences</li>
+                <li>cached_network_image</li>
+                <li>flutter_svg</li>
+                <li>flutter_markdown_plus</li>
+                <li>image_picker</li>
+                <li>video_player</li>
+                <li>just_audio</li>
+                <li>just_waveform</li>
+                <li>audio_session</li>
+                <li>record</li>
+                <li>webview_flutter</li>
+                <li>path_provider</li>
+                <li>url_launcher</li>
+                <li>timezone</li>
+                <li>connectivity_plus</li>
+                <li>file_selector</li>
+                <li>open_file</li>
+                <li>package_info_plus</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-5">
+              <h3 id="stack-category-5">Web и UI</h3>
+              <ul class="stack-tags" aria-label="Web и UI">
+                <li>React</li>
+                <li>Next.js</li>
+                <li>Astro</li>
+                <li>Tailwind CSS</li>
+                <li>PostCSS</li>
+                <li>Radix UI</li>
+                <li>shadcn/ui</li>
+                <li>HeroUI</li>
+                <li>NextUI</li>
+                <li>Mantine</li>
+                <li>Storybook</li>
+                <li>MDX</li>
+                <li>SVGR</li>
+                <li>Redux Toolkit</li>
+                <li>React Redux</li>
+                <li>TanStack Query</li>
+                <li>React Hook Form</li>
+                <li>Formik</li>
+                <li>Zod</li>
+                <li>Yup</li>
+                <li>Axios</li>
+                <li>Embla Carousel</li>
+                <li>React DayPicker</li>
+                <li>Sonner</li>
+                <li>Vaul</li>
+                <li>cmdk</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-6">
+              <h3 id="stack-category-6">Графика и анимация</h3>
+              <ul class="stack-tags" aria-label="Графика и анимация">
+                <li>Motion / Framer Motion</li>
+                <li>GSAP</li>
+                <li>Three.js</li>
+                <li>Remotion</li>
+                <li>Recharts</li>
+                <li>dnd-kit</li>
+                <li>Lottie / dotLottie</li>
+                <li>Compottie</li>
+                <li>tsParticles</li>
+                <li>SVG</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-7">
+              <h3 id="stack-category-7">Backend и API</h3>
+              <ul class="stack-tags" aria-label="Backend и API">
+                <li>Ktor</li>
+                <li>FastAPI</li>
+                <li>Fastify</li>
+                <li>Node.js</li>
+                <li>Netty</li>
+                <li>Pydantic</li>
+                <li>Starlette</li>
+                <li>Uvicorn</li>
+                <li>HTTPX</li>
+                <li>aiohttp</li>
+                <li>REST API</li>
+                <li>WebSockets</li>
+                <li>SSE</li>
+                <li>OpenAPI / Swagger</li>
+                <li>gRPC</li>
+                <li>Protocol Buffers</li>
+                <li>OkHttp</li>
+                <li>Undici</li>
+                <li>Jakarta Mail</li>
+                <li>Mustache</li>
+                <li>Nodemailer</li>
+                <li>PHPMailer</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-8">
+              <h3 id="stack-category-8">AI и агенты</h3>
+              <ul class="stack-tags" aria-label="AI и агенты">
+                <li>LangChain</li>
+                <li>LangGraph</li>
+                <li>OpenRouter</li>
+                <li>OpenAI-compatible APIs</li>
+                <li>Tool calling</li>
+                <li>Structured output</li>
+                <li>LLM streaming</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-9">
+              <h3 id="stack-category-9">Данные и хранилища</h3>
+              <ul class="stack-tags" aria-label="Данные и хранилища">
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>SQLite</li>
+                <li>H2</li>
+                <li>Redis</li>
+                <li>Valkey</li>
+                <li>pgvector</li>
+                <li>Exposed</li>
+                <li>SQLAlchemy</li>
+                <li>Alembic</li>
+                <li>Flyway</li>
+                <li>HikariCP</li>
+                <li>JDBC</li>
+                <li>asyncpg</li>
+                <li>psycopg</li>
+                <li>MinIO</li>
+                <li>S3</li>
+                <li>AWS SDK for Java</li>
+                <li>boto3</li>
+                <li>LevelDB</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-10">
+              <h3 id="stack-category-10">Облако и инфраструктура</h3>
+              <ul class="stack-tags" aria-label="Облако и инфраструктура">
+                <li>OpenStack</li>
+                <li>Keystone</li>
+                <li>Neutron</li>
+                <li>Glance</li>
+                <li>cloud-init</li>
+                <li>Docker</li>
+                <li>Docker Compose</li>
+                <li>Nginx</li>
+                <li>systemd</li>
+                <li>SSH</li>
+                <li>TLS</li>
+                <li>Certbot</li>
+                <li>Cloudflare Workers</li>
+                <li>GitHub Pages</li>
+                <li>GitHub Actions</li>
+                <li>Mailpit</li>
+                <li>ClamAV</li>
+                <li>Adminer</li>
+                <li>Chatwoot</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-11">
+              <h3 id="stack-category-11">VPN и сети</h3>
+              <ul class="stack-tags" aria-label="VPN и сети">
+                <li>Xray</li>
+                <li>libXray</li>
+                <li>VLESS</li>
+                <li>REALITY</li>
+                <li>WireGuard</li>
+                <li>AmneziaWG</li>
+                <li>Shadowsocks</li>
+                <li>sing-box</li>
+                <li>tun2socks</li>
+                <li>Wintun</li>
+                <li>TUN</li>
+                <li>SOCKS5</li>
+                <li>QUIC</li>
+                <li>DNS over HTTPS</li>
+                <li>Netlink</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-12">
+              <h3 id="stack-category-12">Безопасность и криптография</h3>
+              <ul class="stack-tags" aria-label="Безопасность и криптография">
+                <li>Keycloak</li>
+                <li>OAuth 2.0</li>
+                <li>OpenID Connect</li>
+                <li>JWT</li>
+                <li>JOSE</li>
+                <li>Argon2id</li>
+                <li>bcrypt</li>
+                <li>AES-256-GCM</li>
+                <li>HKDF</li>
+                <li>Ed25519</li>
+                <li>X25519</li>
+                <li>secp256k1</li>
+                <li>BIP-32</li>
+                <li>BIP-39</li>
+                <li>SLIP-10</li>
+                <li>TOTP</li>
+                <li>Bouncy Castle</li>
+                <li>CBOR</li>
+                <li>Air-gapped signing</li>
+                <li>Bitcoin</li>
+                <li>EVM</li>
+                <li>Solana</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-13">
+              <h3 id="stack-category-13">Сервисы и интеграции</h3>
+              <ul class="stack-tags" aria-label="Сервисы и интеграции">
+                <li>Telegram Bot API</li>
+                <li>aiogram</li>
+                <li>Telegram Mini Apps</li>
+                <li>MTProto</li>
+                <li>Teleproto</li>
+                <li>YooKassa</li>
+                <li>Platega</li>
+                <li>Firebase Auth</li>
+                <li>Firebase Cloud Messaging</li>
+                <li>Firebase Analytics</li>
+                <li>Firebase Crashlytics</li>
+                <li>Firebase Remote Config</li>
+                <li>Firebase Admin SDK</li>
+                <li>Cloud Functions for Firebase</li>
+                <li>Appodeal</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-14">
+              <h3 id="stack-category-14">Тестирование и качество</h3>
+              <ul class="stack-tags" aria-label="Тестирование и качество">
+                <li>Playwright</li>
+                <li>Vitest</li>
+                <li>React Testing Library</li>
+                <li>jsdom</li>
+                <li>pytest</li>
+                <li>pytest-asyncio</li>
+                <li>JUnit</li>
+                <li>MockK</li>
+                <li>Testcontainers</li>
+                <li>MockWebServer</li>
+                <li>Espresso</li>
+                <li>Compose UI Tests</li>
+                <li>Compose Screenshot Tests</li>
+                <li>xUnit</li>
+                <li>Flutter Test</li>
+                <li>Flutter Integration Test</li>
+                <li>HTTP Mock Adapter</li>
+                <li>Node.js Test Runner</li>
+                <li>Detekt</li>
+                <li>Ruff</li>
+                <li>mypy</li>
+                <li>Pyright</li>
+                <li>ESLint</li>
+                <li>Biome</li>
+                <li>Prettier</li>
+                <li>Chucker</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-15">
+              <h3 id="stack-category-15">Мониторинг и логи</h3>
+              <ul class="stack-tags" aria-label="Мониторинг и логи">
+                <li>Prometheus</li>
+                <li>Grafana</li>
+                <li>Alertmanager</li>
+                <li>Blackbox Exporter</li>
+                <li>Micrometer</li>
+                <li>Sentry</li>
+                <li>PostHog</li>
+                <li>Bugsnag</li>
+                <li>Logback</li>
+                <li>SLF4J</li>
+                <li>Pino</li>
+                <li>Logtail</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-16">
+              <h3 id="stack-category-16">Документы и медиа</h3>
+              <ul class="stack-tags" aria-label="Документы и медиа">
+                <li>ExcelJS</li>
+                <li>Apache POI</li>
+                <li>Apache PDFBox</li>
+                <li>OpenHTMLtoPDF</li>
+                <li>PDF.js</li>
+                <li>Pillow</li>
+                <li>ZXing</li>
+                <li>Python qrcode</li>
+                <li>WebP</li>
+                <li>Day.js</li>
+                <li>date-fns</li>
+              </ul>
+            </article>
+            <article class="stack-group" aria-labelledby="stack-category-17">
+              <h3 id="stack-category-17">Сборка и инструменты</h3>
+              <ul class="stack-tags" aria-label="Сборка и инструменты">
+                <li>Gradle</li>
+                <li>KSP</li>
+                <li>Swift Package Manager</li>
+                <li>Xcode</li>
+                <li>JNA</li>
+                <li>.NET</li>
+                <li>Windows App SDK</li>
+                <li>NuGet</li>
+                <li>npm</li>
+                <li>pnpm</li>
+                <li>uv</li>
+                <li>TypeScript Compiler</li>
+                <li>Vite</li>
+                <li>Webpack</li>
+                <li>Wrangler</li>
+              </ul>
+            </article>
+          </div>
+          <p class="stack-empty" data-stack-empty hidden>Ничего не найдено. Попробуйте другое название.</p>
         </div>
       </section>
 
